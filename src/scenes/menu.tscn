@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://cjbexcukpm28e"]
+[gd_scene load_steps=11 format=3 uid="uid://cjbexcukpm28e"]
 
 [ext_resource type="Texture2D" uid="uid://cbqli5h31ulqg" path="res://assets/sprite/menudeljuego.png" id="1_2521n"]
 [ext_resource type="Script" uid="uid://4fvsayiunn44" path="res://src/scripts/menu.gd" id="1_nr8cr"]
@@ -31,6 +31,20 @@ corner_radius_top_left = 8
 corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
+
+[sub_resource type="LabelSettings" id="LabelSettings_t7jdw"]
+font = ExtResource("2_h7v81")
+font_size = 80
+font_color = Color(0.57254905, 0.78431374, 0.20392157, 1)
+shadow_size = 10
+shadow_color = Color(0.009833369, 0.017537588, 0.003592911, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_50bkv"]
+font = ExtResource("2_h7v81")
+font_size = 90
+font_color = Color(0.011087579, 0.011087578, 0.01108758, 1)
+shadow_size = 11
+shadow_color = Color(0.7431301, 0.8185582, 0.378869, 0.8627451)
 
 [node name="Menu" type="Node2D"]
 script = ExtResource("1_nr8cr")
@@ -69,9 +83,25 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_50bkv")
 text = "CREDITS"
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(336.00003, 333.50003)
-scale = Vector2(0.5378423, 0.49405646)
+position = Vector2(336, 333.50003)
+scale = Vector2(0.5378422, 0.49405646)
 texture = ExtResource("4_t7jdw")
+
+[node name="Titulo_1" type="Label" parent="."]
+offset_left = 734.0
+offset_top = 6.0
+offset_right = 1118.0
+offset_bottom = 103.0
+text = "\"MEMORY\""
+label_settings = SubResource("LabelSettings_t7jdw")
+
+[node name="Titulo_2" type="Label" parent="."]
+offset_left = 720.0
+offset_top = 79.0
+offset_right = 1152.0
+offset_bottom = 188.0
+text = "PROMO´25"
+label_settings = SubResource("LabelSettings_50bkv")
 
 [connection signal="pressed" from="play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="credits" to="." method="_on_credits_pressed"]

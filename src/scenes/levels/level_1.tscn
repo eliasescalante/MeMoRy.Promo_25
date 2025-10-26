@@ -21,6 +21,6 @@ scale = Vector2(0.61905396, 0.5446939)
 texture = ExtResource("2_itge2")
 
 [node name="CartaContainer" type="Node2D" parent="."]
-position = Vector2(301, 148)
+position = Vector2(301, 184)
 
 [node name="Timer" type="Timer" parent="."]

@@ -6,12 +6,14 @@ extends Node2D
 func _ready() -> void:
 	GameState.reiniciar()
 	animacion.play("init")
-	pass # Replace with function body.
+	await get_tree().create_timer(7.0).timeout
+	ir_a_menu()
+	 # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	ir_a_menu()
+	pass
 
 func ir_a_menu():
 	if !animacion.is_playing():
