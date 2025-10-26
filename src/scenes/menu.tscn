@@ -1,0 +1,77 @@
+[gd_scene load_steps=9 format=3 uid="uid://cjbexcukpm28e"]
+
+[ext_resource type="Texture2D" uid="uid://cbqli5h31ulqg" path="res://assets/sprite/menudeljuego.png" id="1_2521n"]
+[ext_resource type="Script" uid="uid://4fvsayiunn44" path="res://src/scripts/menu.gd" id="1_nr8cr"]
+[ext_resource type="FontFile" uid="uid://c7kpcbd4ffb6p" path="res://assets/fonts/BitcountGridSingle-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="2_h7v81"]
+[ext_resource type="Texture2D" uid="uid://cktyg4cb7fj5e" path="res://assets/sprite/menu.png" id="4_t7jdw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h7v81"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 6
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 6
+corner_detail = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nr8cr"]
+bg_color = Color(0.868364, 0.73161393, 0.14437181, 1)
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t7jdw"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_50bkv"]
+bg_color = Color(0.8666667, 0.73333335, 0.14509805, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_nr8cr")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(589.75006, 326.00003)
+scale = Vector2(0.6753732, 0.8649691)
+texture = ExtResource("1_2521n")
+
+[node name="patch" type="ColorRect" parent="."]
+offset_left = 729.0
+offset_top = -34.0
+offset_right = 1013.0
+offset_bottom = 94.0
+
+[node name="play" type="Button" parent="."]
+offset_left = 851.0
+offset_top = 269.0
+offset_right = 1060.0
+offset_bottom = 347.0
+theme_override_fonts/font = ExtResource("2_h7v81")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_h7v81")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nr8cr")
+text = "PLAY"
+
+[node name="credits" type="Button" parent="."]
+offset_left = 855.0
+offset_top = 457.0
+offset_right = 1063.0
+offset_bottom = 536.0
+theme_override_fonts/font = ExtResource("2_h7v81")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_t7jdw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_50bkv")
+text = "CREDITS"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(336.00003, 333.50003)
+scale = Vector2(0.5378423, 0.49405646)
+texture = ExtResource("4_t7jdw")
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="credits" to="." method="_on_credits_pressed"]

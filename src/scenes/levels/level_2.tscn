@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://meir288slcnr"]
+
+[ext_resource type="Script" uid="uid://bey2ehsmi1036" path="res://src/scripts/level_2.gd" id="1_vkesx"]
+[ext_resource type="Texture2D" uid="uid://m3wnx3u7v4f0" path="res://assets/sprite/img31082025_130.png" id="2_xjnks"]
+
+[node name="Level2" type="Node2D"]
+script = ExtResource("1_vkesx")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -52.0
+offset_top = -94.0
+offset_right = 1246.0
+offset_bottom = 766.0
+mouse_filter = 2
+color = Color(0.5411765, 0.57254905, 0.8039216, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.50980395)
+position = Vector2(571.875, 312.37503)
+scale = Vector2(0.61905396, 0.5446939)
+texture = ExtResource("2_xjnks")
+
+[node name="CartaContainer" type="Node2D" parent="."]
+position = Vector2(171, 140)
+
+[node name="Timer" type="Timer" parent="."]

@@ -1,0 +1,29 @@
+[gd_scene load_steps=7 format=3 uid="uid://cl1iaykavkm2a"]
+
+[ext_resource type="AudioStream" uid="uid://ck7qm3sp07lq0" path="res://assets/audio/menu y creditos.ogg" id="1_ebjbm"]
+[ext_resource type="AudioStream" uid="uid://dnayprjdjojvf" path="res://assets/audio/nivel.wav" id="2_qk6u0"]
+[ext_resource type="AudioStream" uid="uid://crku6mbdxnu57" path="res://assets/audio/no.wav" id="3_vjtnb"]
+[ext_resource type="AudioStream" uid="uid://dn6j1u5py7flu" path="res://assets/audio/sonido de carta final.wav" id="4_21k7m"]
+[ext_resource type="AudioStream" uid="uid://dleyru40ys8a4" path="res://assets/audio/sonido de presenta.wav" id="5_86jvb"]
+[ext_resource type="AudioStream" uid="uid://ch13mmspf6qa1" path="res://assets/audio/yay.wav" id="6_qjqll"]
+
+[node name="AudioManager" type="Node2D"]
+
+[node name="MenuYCreditos" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_ebjbm")
+
+[node name="Nivel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_qk6u0")
+volume_db = -7.633
+
+[node name="No" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_vjtnb")
+
+[node name="SonidoDeCartaFinal" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_21k7m")
+
+[node name="SonidoDePresenta" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_86jvb")
+
+[node name="Yay" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_qjqll")

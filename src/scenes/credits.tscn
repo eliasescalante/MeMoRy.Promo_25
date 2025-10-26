@@ -1,0 +1,53 @@
+[gd_scene load_steps=7 format=3 uid="uid://duunhuyqrtadu"]
+
+[ext_resource type="Script" uid="uid://cu2u1ipism7aa" path="res://src/scripts/credits.gd" id="1_8mxkv"]
+[ext_resource type="Texture2D" uid="uid://di1e76xv2ju6r" path="res://assets/sprite/creditos1.png" id="1_y1npw"]
+[ext_resource type="Texture2D" uid="uid://c3lisiqu043my" path="res://assets/sprite/creditos arreglado.png" id="2_pi7e3"]
+[ext_resource type="FontFile" uid="uid://c7kpcbd4ffb6p" path="res://assets/fonts/BitcountGridSingle-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="3_pi7e3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mxkv"]
+bg_color = Color(0.014275216, 0.014275219, 0.014275208, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vxx80"]
+bg_color = Color(0.9301532, 0.7117739, 0.117994614, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Credits" type="Node2D"]
+script = ExtResource("1_8mxkv")
+
+[node name="Creditos1" type="Sprite2D" parent="."]
+position = Vector2(636.29224, 323)
+scale = Vector2(0.91166234, 0.83947366)
+texture = ExtResource("1_y1npw")
+region_enabled = true
+region_rect = Rect2(229.78625, 7.221527, 1399.7457, 760.208)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1261.0
+offset_bottom = 656.0
+color = Color(1, 1, 1, 0.57254905)
+
+[node name="CreditosArreglado" type="Sprite2D" parent="."]
+position = Vector2(589, 329.00003)
+scale = Vector2(0.56971157, 0.5211864)
+texture = ExtResource("2_pi7e3")
+
+[node name="menu" type="Button" parent="."]
+offset_left = 910.0
+offset_top = 536.0
+offset_right = 1126.0
+offset_bottom = 632.0
+theme_override_fonts/font = ExtResource("3_pi7e3")
+theme_override_font_sizes/font_size = 55
+theme_override_styles/normal = SubResource("StyleBoxFlat_8mxkv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_vxx80")
+text = "MENU"
+
+[connection signal="pressed" from="menu" to="." method="_on_menu_pressed"]

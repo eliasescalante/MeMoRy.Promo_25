@@ -1,0 +1,97 @@
+[gd_scene load_steps=10 format=3 uid="uid://ct4yr8300piwe"]
+
+[ext_resource type="Script" uid="uid://durwsqn1whkb6" path="res://src/scripts/win.gd" id="1_fm3t7"]
+[ext_resource type="Texture2D" uid="uid://djh0ldg58p0cu" path="res://assets/sprite/img31082025_132.png" id="1_oue7h"]
+[ext_resource type="FontFile" uid="uid://c7kpcbd4ffb6p" path="res://assets/fonts/BitcountGridSingle-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="2_fm3t7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0xlw4"]
+font = ExtResource("2_fm3t7")
+font_size = 150
+font_color = Color(0.003921569, 0.3254902, 0.003921569, 1)
+shadow_color = Color(0, 0, 0.34509805, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_c42fb"]
+font = ExtResource("2_fm3t7")
+font_size = 200
+font_color = Color(0.029506557, 0.029506557, 0.029506557, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_72ahu"]
+bg_color = Color(0.007843138, 0.007843138, 0.007843138, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3xq7a"]
+bg_color = Color(0.868364, 0.73161393, 0.14437181, 1)
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_183yp"]
+bg_color = Color(0.0035191663, 0.003519169, 0.0035191642, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gpcd6"]
+bg_color = Color(0.8666667, 0.73333335, 0.14509805, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Win" type="Node2D"]
+script = ExtResource("1_fm3t7")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(575.7192, 322.64063)
+rotation = -1.5717765
+scale = Vector2(0.44801846, 0.62871575)
+texture = ExtResource("1_oue7h")
+
+[node name="TIME" type="Label" parent="."]
+offset_left = 290.0
+offset_top = 223.0
+offset_right = 740.0
+offset_bottom = 403.0
+text = "00:00"
+label_settings = SubResource("LabelSettings_0xlw4")
+
+[node name="texto" type="Label" parent="."]
+offset_left = 290.0
+offset_top = 21.0
+offset_right = 770.0
+offset_bottom = 261.0
+text = "TIME"
+label_settings = SubResource("LabelSettings_c42fb")
+
+[node name="play" type="Button" parent="."]
+offset_left = 148.0
+offset_top = 513.0
+offset_right = 502.0
+offset_bottom = 591.0
+theme_override_fonts/font = ExtResource("2_fm3t7")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_72ahu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3xq7a")
+text = "PLAY AGAIN"
+
+[node name="credits" type="Button" parent="."]
+offset_left = 689.0
+offset_top = 506.0
+offset_right = 1029.0
+offset_bottom = 585.0
+theme_override_fonts/font = ExtResource("2_fm3t7")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_183yp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gpcd6")
+text = "CREDITS"
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="credits" to="." method="_on_credits_pressed"]
